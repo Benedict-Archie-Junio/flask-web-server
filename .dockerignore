@@ -1,0 +1,20 @@
+# ================================================================
+# .docekrignore
+# Daftar file/folder yang TIDAK dikirim ke Docker build context
+# ================================================================
+
+venv/
+__pycache__/
+*.pyc
+
+.env
+*.env
+
+.git/
+.gitignore
+.vscode/
+
+start.sh
+README.md
+Dockerfile
+.dockerignore
